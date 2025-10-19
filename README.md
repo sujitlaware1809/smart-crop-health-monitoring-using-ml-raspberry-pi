@@ -1,0 +1,1 @@
+# smart-crop-health-monitoring-using-ml-raspberry-pi-View-Project
